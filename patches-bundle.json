@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-07-18T14:31:17",
-  "description": "## [1.12.3](https://github.com/ajstrick81/morphe-androidtv-patches/compare/v1.12.2...v1.12.3) (2026-07-18)\n\n\n### Bug Fixes\n\n* **hbomax:** support 7.7.0.78 and derive Patch 2 register dynamically ([d35a8b0](https://github.com/ajstrick81/morphe-androidtv-patches/commit/d35a8b043e1a2dacd69b17de7640ebc9a339b694))",
-  "download_url": "https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.12.3/patches-1.12.3.mpp",
+  "created_at": "2026-07-19",
+  "description": "feat(zee5): add support for ZEE5 Android TV patches",
+  "download_url": "https://github.com/WZSE/morphe-androidtv-patches/releases/download/v1.15.0/patches-1.15.0.mpp",
   "signature_download_url": "",
-  "version": "1.12.3"
+  "version": "1.15.0"
 }
