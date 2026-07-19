@@ -10,7 +10,8 @@
     "com.disney.disneyplus": "Disney+ Android TV",
     "com.wbd.hbomax": "HBO Max Android TV",
     "com.bamnetworks.mobile.android.gameday.atbat": "MLB.tv Android TV",
-    "com.cbs.ott": "Paramount+ Android TV"
+    "com.cbs.ott": "Paramount+ Android TV",
+    "com.graymatrix.did": "ZEE5 Android TV"
   },
   "patches": [
     {
@@ -578,6 +579,110 @@
             },
             {
               "version": "4.47.2_tv",
+              "experimental": false
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable ads",
+      "description": "Disables ad loading (Google IMA server-side ad insertion) in the ZEE5 player. Content playback is unaffected.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.graymatrix.did": [
+          "5.78.8"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "ZEE5 Android TV",
+          "packageName": "com.graymatrix.did",
+          "description": "ZEE5: Movies, TV Shows, Series (Android TV)",
+          "appIconColor": 1841960,
+          "targets": [
+            {
+              "version": "5.78.8",
+              "experimental": false
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable analytics",
+      "description": "Disables all third-party analytics (CleverTap, Firebase, Mixpanel, videoanalytics) by short-circuiting the central analytics dispatch method. No tracking data is sent.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.graymatrix.did": [
+          "5.78.8"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "ZEE5 Android TV",
+          "packageName": "com.graymatrix.did",
+          "description": "ZEE5: Movies, TV Shows, Series (Android TV)",
+          "appIconColor": 1841960,
+          "targets": [
+            {
+              "version": "5.78.8",
+              "experimental": false
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable CleverTap",
+      "description": "Prevents the CleverTap analytics SDK from initializing, stopping behavioral tracking and advertising-id (GAID) collection.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.graymatrix.did": [
+          "5.78.8"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "ZEE5 Android TV",
+          "packageName": "com.graymatrix.did",
+          "description": "ZEE5: Movies, TV Shows, Series (Android TV)",
+          "appIconColor": 1841960,
+          "targets": [
+            {
+              "version": "5.78.8",
+              "experimental": false
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Firebase analytics",
+      "description": "Prevents Firebase Analytics from initializing, stopping event and user-property reporting to Google.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.graymatrix.did": [
+          "5.78.8"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "ZEE5 Android TV",
+          "packageName": "com.graymatrix.did",
+          "description": "ZEE5: Movies, TV Shows, Series (Android TV)",
+          "appIconColor": 1841960,
+          "targets": [
+            {
+              "version": "5.78.8",
               "experimental": false
             }
           ]
